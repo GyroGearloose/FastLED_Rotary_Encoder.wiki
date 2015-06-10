@@ -6,7 +6,7 @@ Compared to potentiometers they have the benefit, that the assignment of a value
 An analogRead of a pot takes about 110µsec and during this time the program cannot proceed.
 Rotary Encoder counts are triggered with Interrupts. Make sure that the Interrupt routine is as short as possible, otherwise you will loose the time benefit.
 
-There are many so ways to do this: http://playground.arduino.cc/Main/RotaryEncoders
+There are so many ways to do this: http://playground.arduino.cc/Main/RotaryEncoders
 
 _Another interesting feature might be that also the encoder signal of a DC motor can be used (e.g. the faster the motor turns the brighter the animation gets)._
 ***
