@@ -12,10 +12,9 @@ Another interesting feature might be that also the encoder signal of a DC motor 
 
 
 This sketch is the basics what you need. The encoder shows values from 0..10. Only when the knob is turned and the value is changed it triggers a new effect.
-
 [Encoder_Reading_w_Trigger_on_Change.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Encoder_Reading_w_Trigger_on_Change.ino)
  
 
-This sketch uses the Fire2012 from FastLED 3.1
+This sketch uses the Fire2012 from FastLED 3.1.
 
    
