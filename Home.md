@@ -20,5 +20,7 @@ The encoder reading is directly assigned to the Hue and makes use of a great fea
 
 If don't want to make so many turns to scroll through the color palette just multiply the encoder reading by a suitable value between 1..128 and enjoy.
 
+[Fire2012_control_color_w_Rotary_Encoder.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Fire2012_control_color_w_Rotary_Encoder.ino)
+
 
    
