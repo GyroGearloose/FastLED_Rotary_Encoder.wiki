@@ -16,5 +16,9 @@ This sketch is the basics what you need. The encoder shows values from 0..10. On
  
 
 This sketch uses the Fire2012 from FastLED 3.1.
+The encoder reading is directly assigned to the Hue and makes use of a great feature of the FastLED lib: Hue is limited from 0..255. So there is no need to limit the encoder readings. 
+
+If don't want to make so many turns to scroll through the color palette just multiply the encoder reading by a suitable value between 1..128 and enjoy.
+
 
    
