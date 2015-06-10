@@ -1,4 +1,4 @@
-Welcome to the FastLED_Rotary_Encoder wiki!
+###Welcome to the FastLED_Rotary_Encoder wiki!
 
 Rotary Encoders are great if you want precise settings.
 
@@ -8,19 +8,15 @@ Rotary Encoder counts are triggered with Interrupts. Make sure that the Interrup
 
 There are many so ways to do this: http://playground.arduino.cc/Main/RotaryEncoders
 
-Another interesting feature might be that also the encoder signal of a DC motor can be used (e.g. the faster the motor turns the brighter the animation gets).
+_Another interesting feature might be that also the encoder signal of a DC motor can be used (e.g. the faster the motor turns the brighter the animation gets)._
 
 
-This sketch is the basics what you need. The encoder shows values from 0..10. Only when the knob is turned and the value is changed it triggers a new effect.
-[Encoder_Reading_w_Trigger_on_Change.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Encoder_Reading_w_Trigger_on_Change.ino)
- 
+This sketch is the basics what you need. The encoder shows values from 0..10. Only when the knob is turned and the value is changed it triggers a new effect.  [Encoder_Reading_w_Trigger_on_Change.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Encoder_Reading_w_Trigger_on_Change.ino)
 
-This sketch uses the Fire2012 from FastLED 3.1.
+The other sketch uses the **Fire2012 from FastLED 3.1** .
 The encoder reading is directly assigned to the Hue and makes use of a great feature of the FastLED lib: Hue is limited from 0..255. So there is no need to limit the encoder readings. 
 
-If don't want to make so many turns to scroll through the color palette just multiply the encoder reading by a suitable value between 1..128 and enjoy.
-
-[Fire2012_control_color_w_Rotary_Encoder.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Fire2012_control_color_w_Rotary_Encoder.ino)
+If don't want to make so many turns to scroll through the color palette just multiply the encoder reading by a suitable value between 1..128 and enjoy.  [Fire2012_control_color_w_Rotary_Encoder.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Fire2012_control_color_w_Rotary_Encoder.ino)
 
 
    
