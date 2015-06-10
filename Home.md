@@ -11,7 +11,7 @@ There are many so ways to do this: http://playground.arduino.cc/Main/RotaryEncod
 _Another interesting feature might be that also the encoder signal of a DC motor can be used (e.g. the faster the motor turns the brighter the animation gets)._
 ***
 
-This sketch shows the basics what you need. The encoder shows values from 0..10. Only when the knob is turned and the value is changed it triggers a new effect.  [Encoder_Reading_w_Trigger_on_Change.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Encoder_Reading_w_Trigger_on_Change.ino)
+This sketch shows the basics what you need. The encoder shows values from 0..10. Only when the knob is turned and the value is changed, it triggers a new effect.  [Encoder_Reading_w_Trigger_on_Change.ino](https://github.com/GyroGearloose/FastLED_Rotary_Encoder/blob/master/Encoder_Reading_w_Trigger_on_Change.ino)
 ***
 
 
