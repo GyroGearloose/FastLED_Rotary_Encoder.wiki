@@ -30,5 +30,5 @@ Your options include:
 * a platform like the teensy3.1 where some interrupt handling can happen while writing out led data
 * change your data protocol to be an explicit request/response setup so you only ask for and read data while led data is not being written out.
 
-_Thanks Daniel Garcia
+_Kudos to Daniel Garcia_
    
